@@ -1,0 +1,13 @@
+{
+  "name": "screenshotpunch",
+  "description": "App Store screenshots from Claude Code",
+  "owner": { "name": "ScreenshotPunch", "url": "https://screenshotpunch.com" },
+  "plugins": [
+    {
+      "name": "screenshotpunch",
+      "description": "Finished App Store screenshots for the app you are building.",
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}

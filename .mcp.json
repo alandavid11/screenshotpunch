@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "screenshotpunch": { "type": "http", "url": "https://screenshotpunch.com/mcp" }
+  }
+}
