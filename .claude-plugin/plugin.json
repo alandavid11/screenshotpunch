@@ -1,10 +1,10 @@
 {
   "name": "screenshotpunch",
-  "version": "1.1.0",
-  "description": "Finished App Store screenshots for the app you are building: captures it, briefs the set and saves the files at the exact sizes.",
+  "version": "1.2.0",
+  "description": "Finished App Store screenshots for the app you are building: captures it, briefs the set and saves the files at the exact sizes, in any of the 50 App Store languages.",
   "author": { "name": "ScreenshotPunch", "url": "https://screenshotpunch.com" },
   "privacyPolicyUrl": "https://screenshotpunch.com/privacy/",
   "homepage": "https://screenshotpunch.com/app-store-screenshots-mcp/",
   "license": "MIT",
-  "keywords": ["app-store", "screenshots", "ios", "aso"]
+  "keywords": ["app-store", "screenshots", "ios", "aso", "localization"]
 }

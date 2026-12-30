@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "screenshotpunch",
-      "description": "Finished App Store screenshots for the app you are building.",
+      "description": "Finished App Store screenshots for the app you are building, in any of the 50 App Store languages.",
       "source": "./",
       "category": "design"
     }

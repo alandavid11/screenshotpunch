@@ -31,6 +31,14 @@ xcrun simctl status_bar booted clear
 
 Look at every capture before you upload it. Take it again if there is a keyboard, a spinner, a debug banner or cut text.
 
+If the app is translated and the user wants several languages, capture the same screens in each one, so every poster shows the app its readers will use:
+
+```sh
+xcrun simctl launch --terminate-running-process booted <bundle id> -AppleLanguages "(es-MX)" -AppleLocale es_MX
+```
+
+Send those with `language_captures.upload_command`, each with the number of the screenshot it matches. A language without its own captures shows the main ones. A set takes any of the 50 App Store languages, with the codes App Store Connect uses, such as `de-DE`, `ja` or `pt-BR`.
+
 One project is one device, and the first capture decides which. Make another project for each extra device.
 
 If you cannot run the app, ask the user for their captures and attach them with `add_screenshots`. If they have none and the app is already published, use `redesign_from_app_store_link` instead. Confirm first that the app is theirs.
@@ -43,7 +51,7 @@ If the project says `free_first_screenshot`, the user can see the first one befo
 
 ## 4. Deliver
 
-Call `get_screenshots` until the status is `done`, usually 3 to 10 minutes. Tell the user how many are ready as it goes. Save every file to `fastlane/screenshots/<locale>/` if the project uses fastlane, adding the size to the file name. Otherwise use `app-store-screenshots/<locale>/<size>/`.
+Call `get_screenshots` until the status is `done`, usually 3 to 10 minutes, or longer with many languages: about half a minute per image. In a set with many languages, pass `locale` to get the files of one at a time. Tell the user how many are ready as it goes. Save every file to `fastlane/screenshots/<locale>/` if the project uses fastlane, adding the size to the file name. Otherwise use `app-store-screenshots/<locale>/<size>/`.
 
 Compare each poster with its capture. Tell the user about anything listed in `problems` and anything you see yourself, and offer `change_screenshot` with its price. Finish with where the files are and the link to the project.
 
