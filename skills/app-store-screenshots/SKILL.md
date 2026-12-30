@@ -39,6 +39,8 @@ If you cannot run the app, ask the user for their captures and attach them with 
 
 Offer two or three styles from `list_styles` that fit the app, with their example links, and say which one you would choose. Then tell the user `price_credits` and wait for a yes. Never call `generate_screenshots` without it.
 
+If the project says `free_first_screenshot`, the user can see the first one before paying: offer it, and call `generate_screenshots` with `free_first_screenshot: true` and `price_credits: 0`. It comes back as a small preview with a watermark, once per person and app. The paid set continues from it.
+
 ## 4. Deliver
 
 Call `get_screenshots` until the status is `done`, usually 3 to 10 minutes. Tell the user how many are ready as it goes. Save every file to `fastlane/screenshots/<locale>/` if the project uses fastlane, adding the size to the file name. Otherwise use `app-store-screenshots/<locale>/<size>/`.
